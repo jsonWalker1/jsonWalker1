@@ -18,7 +18,6 @@ Most of what you see here I built to learn something specific. Each README says 
 
 - [Rust-Game](https://github.com/jsonWalker1/Rust-Game): a 3D city builder in Rust and Bevy
 - [Varilka](https://github.com/jsonWalker1/Varilka): a Flutter app that suggests recipes from your ingredients
-- [Miranda](https://github.com/jsonWalker1/Miranda) and [LUPE2](https://github.com/jsonWalker1/LUPE2): earlier front-end work
 
 ## Learning now
 
