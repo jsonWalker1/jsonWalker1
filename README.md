@@ -21,4 +21,4 @@ Most of what you see here I built to learn something specific. Each README says 
 
 ## Learning now
 
-Rust, Linux internals, and deeper Terraform and Ansible.
+Rust, Swift, Linux internals, and deeper Terraform and Ansible.
